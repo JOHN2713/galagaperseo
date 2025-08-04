@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Galaga - Juego</title>
+  <style>
+    @font-face {
+    font-family: 'MetalSlugLatino';
+    src: url('/static/fonts/MetalSlugLatino-Regular.ttf') format('truetype');
+    }
+    body {
+      margin: 0;
+      overflow: hidden;
+    }
+    #game-container {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <!-- Phaser CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3.55.2/dist/phaser.min.js"></script>
+
+  <!-- Scripts del juego -->
+  
+  <script src="{{ url_for('static', filename='js/game2.js') }}"></script>
+</body>
+</html>

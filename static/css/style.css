@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  font-family: 'MetalSlugLatino';
+  background: url('/static/images/start-bg.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.start-screen {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.start-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #00c3ff;
+  color: white;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.start-button:hover {
+  background-color: #0099cc;
+}
+
+canvas {
+  display: block;
+  width: 100vw !important;
+  height: 100vh !important;
+  object-fit: contain;
+}

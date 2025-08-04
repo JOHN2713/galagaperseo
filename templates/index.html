@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Galaga PERSEO - Juego</title>
+  
+  <!-- Tipografía personalizada -->
+  <style>
+    @font-face {
+      font-family: 'MetalSlugLatino';
+      src: url('/static/fonts/MetalSlugLatino-Regular.ttf') format('truetype');
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background-color: black;
+      font-family: 'MetalSlugLatino', sans-serif;
+    }
+
+    #game-container {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+
+  <!-- Phaser -->
+  <script src="https://cdn.jsdelivr.net/npm/phaser@3/dist/phaser.min.js"></script>
+  <script src="{{ url_for('static', filename='js/game2.js') }}"></script>
+</head>
+
+<body>
+  <div id="game-container"></div>
+</body>
+</html>
